@@ -19,7 +19,8 @@ I Develop All Sorts Of Software From Desktop Apps, Web, Mobile, And Even Some AI
 
 </div>
 
-## 💼 Experience
+<details>
+<summary align="center"><h2>💼 Experience</h2></summary>
 
 #### Software Engineer
 **Diagnocode Solutions** · Remote · Feb 2025 – Present
@@ -50,14 +51,17 @@ I Develop All Sorts Of Software From Desktop Apps, Web, Mobile, And Even Some AI
 **SETRAM** · Oran, Algeria · Sep – Oct 2021
 
 - Built PasswordSafe, a WPF app for storing and managing company device account passwords
-
-## 🎓 Education
+</details>
+<details>
+<summary align="center"><h2>🎓 Education</h2></summary>
 
 | Period | Degree | School |
 |---|---|---|
 | 2025 – 2028 (expected) | **PhD Candidate**, Computer Software Engineering | ESI-SBA |
 | 2022 – 2023 | **Master's**, Computer Science | ESI-SBA |
 | 2018 – 2023 | **State Engineer**, Information Systems & Web | ESI-SBA |
+
+</details>
 <div align="center">
   
 ### 📫 How to reach me:
