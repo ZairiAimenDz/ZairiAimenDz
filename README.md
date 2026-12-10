@@ -18,7 +18,6 @@ I Develop All Sorts Of Software From Desktop Apps, Web, Mobile, And Even Some AI
 [![mongodb,githubactions,mysql,nginx,postgres,postman,rabbitmq,redis,sqlite,tailwind](https://skillicons.dev/icons?i=mongodb,mysql,githubactions,nginx,postgres,postman,rabbitmq,redis,sqlite,tailwind)](https://skillicons.dev)
 
 </div>
-
 <details>
 <summary align="center"><h2>💼 Experience</h2></summary>
 
@@ -52,6 +51,7 @@ I Develop All Sorts Of Software From Desktop Apps, Web, Mobile, And Even Some AI
 
 - Built PasswordSafe, a WPF app for storing and managing company device account passwords
 </details>
+<div align="center">
 <details>
 <summary align="center"><h2>🎓 Education</h2></summary>
 
@@ -62,7 +62,7 @@ I Develop All Sorts Of Software From Desktop Apps, Web, Mobile, And Even Some AI
 | 2018 – 2023 | **State Engineer**, Information Systems & Web | ESI-SBA |
 
 </details>
-<div align="center">
+
   
 ### 📫 How to reach me:
 
